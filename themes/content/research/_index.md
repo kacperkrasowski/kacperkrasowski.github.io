@@ -3,7 +3,7 @@ title: ""
 layout: "page"
 ---
 
-## Working Papers
+## Work in progress
 
 - [**"Impact of Censorship in Social Media"**](/blog/kindle-to-notion/) (2024)  
   _This paper examines the impact of social media censorship on polarization, disagreement,
