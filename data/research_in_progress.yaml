@@ -8,4 +8,7 @@
 
 - title: "Who Gets the Credit? Generative AI and Citation Patterns in Economics"
   description: "How generative AI affects citation patterns in economics."
-  authors: ["Kacper Krasowski", "Brett McCully"]
+  authors:
+    - "Kacper Krasowski"
+    - name: "Brett McCully"
+      url: "https://www.brettmccully.com/"

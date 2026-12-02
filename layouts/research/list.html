@@ -91,7 +91,20 @@
     <p>{{ .description }}</p>
   </div>
   {{- with .authors }}
-  <footer class="entry-footer">{{ delimit . ", " }}</footer>
+  <footer class="entry-footer">
+    {{- range $i, $author := . -}}
+      {{- if gt $i 0 }}, {{ end -}}
+      {{- if reflect.IsMap $author -}}
+        {{- with $author.url -}}
+          <a href="{{ . }}" target="_blank" rel="noopener">{{ $author.name }}</a>
+        {{- else -}}
+          {{ $author.name }}
+        {{- end -}}
+      {{- else -}}
+        {{ $author }}
+      {{- end -}}
+    {{- end -}}
+  </footer>
   {{- end }}
 </article>
 {{- end }}
