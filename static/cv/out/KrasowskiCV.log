@@ -1,9 +1,9 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.29)  29 OCT 2026 14:29
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025) (preloaded format=pdflatex 2026.1.29)  2 DEC 2026 12:56
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
-**static/cv/CV.tex
-(./static/cv/CV.tex
+**KrasowskiCV.tex
+(./KrasowskiCV.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
@@ -204,8 +204,8 @@ Package: needspace 2025/03/13 v1.3e reserve vertical space
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count300
 )
-(static/cv/out/CV.aux)
-\openout1 = `CV.aux'.
+(out/KrasowskiCV.aux)
+\openout1 = `KrasowskiCV.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 41.
 LaTeX Font Info:    ... okay on input line 41.
@@ -261,37 +261,37 @@ LaTeX Font Info:    ... okay on input line 41.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 Package hyperref Info: Link coloring OFF on input line 41.
-(static/cv/out/CV.out) (static/cv/out/CV.out)
+(out/KrasowskiCV.out) (out/KrasowskiCV.out)
 \@outlinefile=\write3
-\openout3 = `CV.out'.
+\openout3 = `KrasowskiCV.out'.
 
  [1
 
 {/usr/local/texlive/2025/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{/usr/loc
-al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}{/usr/local
-/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.enc}]
+al/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <10.95> on input line 127.
+(Font)              <10.95> on input line 140.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <8> on input line 127.
+(Font)              <8> on input line 140.
 LaTeX Font Info:    External font `cmex10' loaded for size
-(Font)              <6> on input line 127.
- [2] (static/cv/out/CV.aux)
+(Font)              <6> on input line 140.
+ [2{/usr/local/texlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-ts1.en
+c}] (out/KrasowskiCV.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
  ***********
-Package rerunfilecheck Info: File `CV.out' has not changed.
+Package rerunfilecheck Info: File `KrasowskiCV.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 8908 strings out of 467533
- 137002 string characters out of 5419495
- 565848 words of memory out of 5000000
+ 8907 strings out of 467533
+ 137033 string characters out of 5419495
+ 563913 words of memory out of 5000000
  37752 multiletter control sequences out of 15000+600000
  637654 words of font info for 59 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,5n,79p,259b,444s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,5n,79p,258b,444s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1095.pfb>
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1200.pfb></
 usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfbx1728.pfb></us
@@ -299,7 +299,7 @@ r/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm0800.pfb></usr/
 local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb></usr/lo
 cal/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1095.pfb></usr/loca
 l/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti1095.pfb>
-Output written on static/cv/out/CV.pdf (2 pages, 139356 bytes).
+Output written on out/KrasowskiCV.pdf (2 pages, 140825 bytes).
 PDF statistics:
  65 PDF objects out of 1000 (max. 8388607)
  45 compressed objects within 1 object stream

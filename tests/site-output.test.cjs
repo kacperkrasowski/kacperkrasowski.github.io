@@ -36,10 +36,12 @@ test('all generated internal links and asset references resolve', () => {
     }
 });
 
-test('both CV URLs serve the current PDF and exclude build artifacts', () => {
-    const current = fs.readFileSync(path.join(root, 'static/cv/out/CV.pdf'));
-    assert.deepEqual(fs.readFileSync(path.join(output, 'cv/out/CV.pdf')), current);
-    assert.deepEqual(fs.readFileSync(path.join(output, 'cv/CV.pdf')), current);
+test('named and legacy CV URLs serve the current PDF and exclude build artifacts', () => {
+    const current = fs.readFileSync(path.join(root, 'static/cv/out/KrasowskiCV.pdf'));
+    for (const url of ['cv/KrasowskiCV.pdf', 'cv/out/KrasowskiCV.pdf', 'cv/CV.pdf', 'cv/out/CV.pdf']) {
+        assert.deepEqual(fs.readFileSync(path.join(output, url)), current);
+    }
+    assert.match(read('index.html'), /href="https:\/\/kacperkrasowski\.github\.io\/cv\/KrasowskiCV\.pdf"/);
     for (const file of files(output)) {
         assert.doesNotMatch(file, /(?:\.(?:tex|aux|log|fls|fdb_latexmk|out|synctex\.gz)|\/\.DS_Store)$/);
     }

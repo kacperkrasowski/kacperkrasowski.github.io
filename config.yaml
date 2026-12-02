@@ -22,7 +22,11 @@ module:
         - "**/*.synctex.gz"
     - source: static/cv/out
       target: static/cv
-      includeFiles: ["CV.pdf"]
+      includeFiles: ["KrasowskiCV.pdf"]
+    - source: static/cv/out/KrasowskiCV.pdf
+      target: static/cv/CV.pdf
+    - source: static/cv/out/KrasowskiCV.pdf
+      target: static/cv/out/CV.pdf
 
 menu:
   main:
@@ -80,7 +84,7 @@ params:
     subtitle: |
       <span style="color:var(--secondary);"><i>PhD student & REStud's Social Media Manager</i></span><br><br>
       Hi, I am a PhD student at [**_Barcelona School of Economics_**](https://bse.eu/) and [**_Collegio Carlo Alberto_**](https://www.carloalberto.org/). My research focuses on **Digital Technologies**, such as **Generative AI** and **Social Media**.
-      Check my [CV](/cv/out/CV.pdf)
+      Check my [CV](/cv/KrasowskiCV.pdf)
 
  
     imageUrl: "home/web.jpg"
