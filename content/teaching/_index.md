@@ -1,9 +1,8 @@
 ---
-title: ""
+title: "Teaching"
+description: "Courses and teaching materials in statistics, econometrics, optimization, and organizational economics."
 layout: "page"
 ---
-# Teaching
-
 ## Instructor
 
 - [**Statistics (MSc)**](https://github.com/kacperkrasowski/StatisticsBSE)\

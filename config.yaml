@@ -6,6 +6,24 @@ languageCode: en-us
 title: Kacper Krasowski
 theme: PaperMod
 
+# Publish the current CV at both its current and legacy URLs, without build files.
+module:
+  mounts:
+    - source: static
+      target: static
+      excludeFiles:
+        - "**/.DS_Store"
+        - "**/*.tex"
+        - "**/*.aux"
+        - "**/*.log"
+        - "**/*.fls"
+        - "**/*.fdb_latexmk"
+        - "**/*.out"
+        - "**/*.synctex.gz"
+    - source: static/cv/out
+      target: static/cv
+      includeFiles: ["CV.pdf"]
+
 menu:
   main:
     - identifier: home
@@ -38,6 +56,9 @@ menu:
     #   weight: 70
 
 params:
+  description: "Kacper Krasowski is a PhD student at Barcelona School of Economics and Collegio Carlo Alberto, researching applied economics, AI, and digital technologies."
+  schema:
+    publisherType: Person
   keywords: ["economics", "PhD", "research", "Kacper Krasowski", "Social Media", "CCA", "UniTo", "BSE", "AI", "Digital", "LLM", "GenAI", "Barcelona", "Torino", "Turin", "Olsztyn"]
   author: "Kacper Krasowski"
   showToc: true
@@ -57,12 +78,13 @@ params:
     enabled: true
     title: "Kacper Krasowski"
     subtitle: |
-      <span style="color:gray;"><i>PhD student & REStud's Social Media Manager</i></span><br><br>
+      <span style="color:var(--secondary);"><i>PhD student & REStud's Social Media Manager</i></span><br><br>
       Hi, I am a PhD student at [**_Barcelona School of Economics_**](https://bse.eu/) and [**_Collegio Carlo Alberto_**](https://www.carloalberto.org/). My research focuses on **Digital Technologies**, such as **Generative AI** and **Social Media**.
       Check my [CV](/cv/out/CV.pdf)
 
  
     imageUrl: "home/web.jpg"
+    imageTitle: "Kacper Krasowski"
     imageWidth: 300
     imageHeight: 400
     # buttons:

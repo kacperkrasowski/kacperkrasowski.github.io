@@ -21,8 +21,11 @@ jobs:
         with:
           hugo-version: '0.123.7'
 
+      - name: Test the site and teaching visualizations
+        run: node --test tests/*.test.cjs
+
       - name: Build the site
-        run: hugo
+        run: hugo --cleanDestinationDir
         
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v3

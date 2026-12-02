@@ -1,5 +1,5 @@
 ---
-title: "Social Media and Labor Market outcomes. An analysis of Facebook effect on college graduates earnings"
+title: "Social Media and Labor Market Outcomes: The Effect of Facebook on College Graduates' Earnings"
 description: "Quasi-experimental evidence on the effect of Facebook exposure during college on graduates’ earnings."
 paper_status: "working"   # working | published
 paper_year: 2025

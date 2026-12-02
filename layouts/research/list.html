@@ -20,7 +20,7 @@
 </div>
 {{- end }}
 
-{{- $pages := .RegularPages.ByDate.Reverse }}
+{{- $pages := .RegularPages.ByParam "paper_year" | collections.Reverse }}
 {{- $working := where $pages "Params.paper_status" "working" }}
 {{- $published := where $pages "Params.paper_status" "published" }}
 

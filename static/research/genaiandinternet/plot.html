@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Interactive \u0305Q vs \u03C6 Plot</title>
+  <title>Generative AI: Information Supply and Consumed Quality</title>
   <!-- Include Plotly.js -->
   <script src="https://cdn.plot.ly/plotly-2.24.1.min.js"></script>
   <style>
@@ -277,10 +277,6 @@
       if (!isFinite(maxY) || isNaN(maxY)) {
         maxY = 1;
       }
-      window.addEventListener('resize', () => {
-        const el = document.getElementById('plotQ');
-        if (el) Plotly.Plots.resize(el);
-      });
 
        const labels = isMobile
         ? {
@@ -381,6 +377,9 @@
 
     document.getElementById('delta-slider').addEventListener('input', updatePlot);
     document.getElementById('eta-slider').addEventListener('input', updatePlot);
+    window.addEventListener('resize', () => {
+      Plotly.Plots.resize(document.getElementById('plotQ'));
+    });
 
     // Initial plot
     syncThemeVarsFromParent();

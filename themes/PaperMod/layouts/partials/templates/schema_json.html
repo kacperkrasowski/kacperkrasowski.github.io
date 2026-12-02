@@ -81,8 +81,12 @@
     {{ (path.Join .RelPermalink .Params.cover.image ) | absURL }},
     {{- end}}
   {{- end -}}
+  {{- if not .PublishDate.IsZero }}
   "datePublished": {{ .PublishDate }},
+  {{- end }}
+  {{- if not .Lastmod.IsZero }}
   "dateModified": {{ .Lastmod }},
+  {{- end }}
   {{- with (.Params.author | default site.Params.author) }}
   "author":
     {{- if (or (eq (printf "%T" .) "[]string") (eq (printf "%T" .) "[]interface {}")) -}}

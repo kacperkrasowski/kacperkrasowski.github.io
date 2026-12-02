@@ -9,7 +9,7 @@ slug: "censorship"
 tags: ["research", "social media", "opinion dynamics", "censorship", "polarization"]
 # buttons
 pdf: "/research/impact/impact_writeup.pdf"
-slides: "/research/social/social_slides.pdf"
+slides: "/research/impact/impact_slides.pdf"
 showToc: false
 # optional
 hideMeta: true

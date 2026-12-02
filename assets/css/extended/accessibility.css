@@ -1,0 +1,5 @@
+/* Keep links readable against the light theme's white backgrounds. */
+:root {
+    --accent: rgb(110, 65, 154);
+    --accent-active: rgb(87, 48, 126);
+}

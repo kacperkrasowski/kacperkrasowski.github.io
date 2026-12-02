@@ -147,7 +147,8 @@ GenAI can therefore initially degrade the information environment, but improve i
 
 <iframe
   src="/research/genaiandinternet/plot.html"
-  width="120%"
+  title="How generative AI affects information supply and consumed quality"
+  width="100%"
   height="620"
   style="border: none; border-radius: 8px;"
 ></iframe>
