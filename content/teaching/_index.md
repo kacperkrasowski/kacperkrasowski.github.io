@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-description: "Courses and teaching materials in statistics, econometrics, optimization, and organizational economics."
+description: "Teaching evaluations are available upon request."
 layout: "page"
 ---
 ## Instructor
