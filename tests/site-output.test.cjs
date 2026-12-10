@@ -63,18 +63,27 @@ test('research keeps preliminary projects separate and the censorship slides cor
     const html = read('research/index.html');
     const preliminary = html.split('>Preliminary work</h2>')[1].split(/>Published (?:&amp;|&) Forthcoming<\/h2>/)[0];
     assert.equal((preliminary.match(/<article\b/g) || []).length, 3);
-    assert.equal((preliminary.match(/<a\b/g) || []).length, 2);
+    assert.equal((preliminary.match(/<a\b/g) || []).length, 1);
     assert.match(preliminary, /href="https:\/\/www\.brettmccully\.com\/"[^>]*>Brett McCully<\/a>/);
-    assert.match(preliminary, /href="https:\/\/kacperkrasowski\.github\.io\/research\/who-gets-the-credit\/"[^>]*>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/a>/);
-    const dashboard = read('research/who-gets-the-credit/index.html');
-    assert.match(dashboard, /<h1>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/h1>/);
-    assert.ok(dashboard.includes('id="citation-plot"') && dashboard.includes('id="did-plot"'));
+    assert.match(preliminary, /<h2>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/h2>/);
     assert.doesNotMatch(preliminary, /class="button"|>PDF<|>Slides</);
     const censorship = [...html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article>/g)]
         .map(match => match[0]).find(article => article.includes('Impact of Censorship'));
     assert.match(censorship, /href="https:\/\/kacperkrasowski\.github\.io\/research\/impact\/impact_slides\.pdf"/);
     assert.doesNotMatch(censorship, /social_slides\.pdf/);
     assert.doesNotMatch(html, /Working Papers/);
+});
+
+test('the Brett dashboard has a direct URL and stays unlisted', () => {
+    assert.doesNotMatch(read('research/index.html'), /href="[^"]*\/(?:Brett|who-gets-the-credit)\//);
+    assert.doesNotMatch(read('sitemap.xml'), /\/(?:Brett|who-gets-the-credit)\//);
+    assert.equal(fs.existsSync(path.join(output, 'research/who-gets-the-credit')), false);
+    const dashboard = read('Brett/index.html');
+    assert.match(dashboard, /<h1>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/h1>/);
+    assert.ok(dashboard.includes('id="citation-plot"') && dashboard.includes('id="did-plot"'));
+    for (const html of [dashboard, read('Brett/provider-pilot-report.html')]) {
+        assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
+    }
 });
 
 test('structured metadata and feeds omit unknown publication dates', () => {
