@@ -63,8 +63,12 @@ test('research keeps preliminary projects separate and the censorship slides cor
     const html = read('research/index.html');
     const preliminary = html.split('>Preliminary work</h2>')[1].split(/>Published (?:&amp;|&) Forthcoming<\/h2>/)[0];
     assert.equal((preliminary.match(/<article\b/g) || []).length, 3);
-    assert.equal((preliminary.match(/<a\b/g) || []).length, 1);
+    assert.equal((preliminary.match(/<a\b/g) || []).length, 2);
     assert.match(preliminary, /href="https:\/\/www\.brettmccully\.com\/"[^>]*>Brett McCully<\/a>/);
+    assert.match(preliminary, /href="https:\/\/kacperkrasowski\.github\.io\/research\/who-gets-the-credit\/"[^>]*>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/a>/);
+    const dashboard = read('research/who-gets-the-credit/index.html');
+    assert.match(dashboard, /<h1>Who Gets the Credit\? Generative AI and Citation Patterns in Economics<\/h1>/);
+    assert.ok(dashboard.includes('id="citation-plot"') && dashboard.includes('id="did-plot"'));
     assert.doesNotMatch(preliminary, /class="button"|>PDF<|>Slides</);
     const censorship = [...html.matchAll(/<article\b[^>]*>[\s\S]*?<\/article>/g)]
         .map(match => match[0]).find(article => article.includes('Impact of Censorship'));
